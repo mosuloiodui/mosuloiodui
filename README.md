@@ -24,6 +24,12 @@ A C&W L2 attack on an intrusion-detection MLP (UNSW-NB15, baseline accuracy 85.2
 ➡️ **98%+** of detected attacks are turned into false negatives. The Isolation Forest catches **91.6%** of them (8.4% bypass).
 `PyTorch` · `Adversarial ML` · `Isolation Forest`
 
+### ⚡ [Day-Ahead Carbon Intensity Forecasting with an SVR](https://github.com/mosuloiodui/carbon-intensity-svr)
+*Mines Saint-Étienne, Data Science mini-project · 2026*
+Forecasts the next 24 hours of electricity carbon intensity in Germany so that a daily 4-hour compute job can run in the cleanest window. The project covers anomaly cleaning on a regular UTC grid, 20 strictly causal features (lags, last known value, renewable share) and an RBF SVR tuned by time-series cross-validation on whole days.
+➡️ Test RMSE of **59.0 gCO₂eq/kWh against 96.9** for the persistence baseline (**−39 %**), over 92 days.
+`scikit-learn` · `SVR` · `Time series` · `pandas`
+
 ### 🤖 [B2B Agentic AI Pipeline](https://github.com/mosuloiodui/B2B_AI_Agent)
 *Internship at 3LM Solutions · July–August 2026*
 A multi-LLM pipeline (Ollama, NVIDIA Nemotron, Google AI Mode) that finds a Luxembourg company in the official registry, checks whether it is B2B, and answers questions from its official history. It includes API integration and full LangSmith tracing.
